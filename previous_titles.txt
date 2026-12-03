@@ -4317,3 +4317,4 @@ Reproducible distributions of energy-relaxation times in superconducting qubits 
 TyxonQ: A Workflow Layer for Quantum Computing in Chemistry
 Quantum theory of a three-photon Kerr parametric oscillator: from exact solution to the Kerr-cat qutrit
 Gate-tunable spin splitting for Andreev spin qubits in Ge quantum well heterostructures
+Superstrong dynamics and directional emission of a giant atom in a structured bath
