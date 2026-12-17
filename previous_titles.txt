@@ -4332,3 +4332,15 @@ Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with In
 Hybrid Quantum-Classical Combinatorial Optimization with Parameterized Distribution Evolution and Controlled Quantum Enhancement
 Universal quantum computation and error correction on a globally controlled ring
 Conditional squeezing of a mechanical oscillator approaching the quantum regime
+Quantum Error Correction for Reliable Quantum Memory
+Measurement-Free Quantum Error Correction of Erasure Errors
+Global driving of superconducting qubits through a shared control line
+The Bootstrap decoder for logical SU(2) gates in transversal quantum architectures
+Conjugate-channel discrimination and one-shot manipulation of dynamical imaginarity
+Clifford simulator for quantum error correction under non-Pauli device noise
+Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits
+Experimental advantages from tunable space-time tradeoffs in quantum circuits
+Quantum state superconducting diode effect through a pair of Andreev spin qubits
+Homological classification of logical diagonal gates in the Clifford hierarchy
+Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes
+QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams
